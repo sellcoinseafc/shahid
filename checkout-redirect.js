@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.checkout-redirect').forEach(btn=>btn.addEventListener('click',()=>{window.location.href='payment.html';}));});

@@ -772,3 +772,14 @@ body {
 .price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.8rem!important}
 .price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1rem!important}
 @media(max-width:380px){.price-triplet-row.corner-old-price{gap:12px!important;padding:14px 12px!important}.price-triplet-row.corner-old-price .current-price-main{font-size:2.3rem!important}.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.72rem!important}.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:.92rem!important}}
+
+
+/* Move account activation note below purchase CTA and keep it compact */
+.compact-activation{margin:10px 0 2px!important;padding:10px 12px!important;border:1px solid rgba(0,224,150,.22)!important;border-radius:12px!important;background:rgba(0,224,150,.035)!important;box-shadow:none!important}
+.compact-activation .activation-glow-line,.compact-activation .activation-shield-badge{display:none!important}
+.compact-activation .activation-content-row{display:flex!important;align-items:center!important;gap:9px!important}
+.compact-activation .activation-text-col{flex:1!important}
+.compact-activation h4{font-size:.78rem!important;font-weight:800!important;color:#00d99a!important;margin:0 0 2px!important}
+.compact-activation p{font-size:.65rem!important;line-height:1.55!important;color:#9eacbd!important;margin:0!important}
+.compact-activation .activation-icon-col{display:flex!important;align-items:center!important;justify-content:center!important;color:#00d99a!important;flex:0 0 auto!important}
+.compact-activation .activation-icon-col svg{width:20px!important;height:20px!important}

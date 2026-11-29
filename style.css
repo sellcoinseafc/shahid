@@ -761,3 +761,14 @@ body {
 .price-triplet-row.corner-old-price .discount-percent-badge span{display:inline!important;font-size:.82rem!important;font-weight:800!important;color:#aebdce!important}
 .price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:.95rem!important;font-weight:900!important;color:#00e096!important}
 @media(max-width:380px){.price-triplet-row.corner-old-price{padding:16px 12px!important}.price-triplet-row.corner-old-price .current-price-main{font-size:2.45rem!important}}
+
+
+/* Compact inline price + savings: balanced card edges and reduced vertical footprint */
+.price-triplet-row.corner-old-price{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:18px!important;padding:16px 18px!important;min-height:unset!important}
+.price-triplet-row.corner-old-price .price-after-block{order:1!important;display:flex!important;flex-direction:row!important;align-items:baseline!important;justify-content:center!important;gap:6px!important;width:auto!important;min-height:unset!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+.price-triplet-row.corner-old-price .current-price-main{font-size:2.55rem!important;line-height:1.1!important;display:flex!important;align-items:baseline!important;gap:5px!important;white-space:nowrap!important}
+.price-triplet-row.corner-old-price .current-price-main span:last-child{font-size:.9rem!important}
+.price-triplet-row.corner-old-price .discount-percent-badge{order:2!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:4px!important;padding:0!important;min-width:unset!important;border:0!important;background:transparent!important;box-shadow:none!important;transform:none!important;animation:none!important;white-space:nowrap!important}
+.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.8rem!important}
+.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1rem!important}
+@media(max-width:380px){.price-triplet-row.corner-old-price{gap:12px!important;padding:14px 12px!important}.price-triplet-row.corner-old-price .current-price-main{font-size:2.3rem!important}.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.72rem!important}.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:.92rem!important}}

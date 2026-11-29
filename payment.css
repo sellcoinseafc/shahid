@@ -35,3 +35,9 @@
 .payment-action-area button{width:100%;border:0;border-radius:12px;padding:12px;font-family:inherit;font-weight:900;background:var(--green);color:#04111b}
 .payment-action-area input[type=file]{width:100%;margin:10px 0;color:var(--muted)}
 @media(max-width:360px){.payment-brand-row{gap:5px}.brand{font-size:.65rem;padding:4px 6px}}
+
+.payment-method{position:relative;padding-right:42px}
+.payment-method:after{content:"";position:absolute;right:15px;top:18px;width:17px;height:17px;border:2px solid #64748b;border-radius:50%;background:transparent}
+.payment-method[aria-pressed="true"]:after{border-color:var(--green);box-shadow:inset 0 0 0 4px #0a111d;background:var(--green)}
+.payment-brand-row img{height:30px;max-width:76px;width:auto;object-fit:contain;background:#fff;padding:4px;border-radius:6px}
+.tabby-logo{width:84px;height:34px;object-fit:contain;background:#fff;border-radius:7px;padding:4px}

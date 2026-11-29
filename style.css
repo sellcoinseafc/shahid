@@ -612,3 +612,13 @@ body {
     color: var(--text-muted);
     font-weight: 700;
 }
+
+/* Requested mobile pricing and installment contrast adjustments */
+.current-price-main{font-size:2.35rem!important;line-height:1.05!important}
+.current-price-main span{font-size:1rem!important}
+.btn-primary-checkout{font-size:.92rem!important;padding:10px 9px!important}
+.installment-whatsapp-banner{border:1px dashed #b8c2cf!important;color:#fff!important}
+.installment-whatsapp-banner .inst-banner-left span,.installment-whatsapp-banner .click-here-link{color:#fff!important}
+.click-here-link{border:1px solid #b8c2cf!important;background:rgba(255,255,255,.07)!important}
+.inst-bottom-highlight{color:#fff!important;border:1px solid #b8c2cf!important;background:rgba(255,255,255,.07)!important}
+.inst-bottom-highlight strong{color:#fff!important}

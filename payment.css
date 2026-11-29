@@ -57,3 +57,10 @@
 .payment-details .existing-fields label{display:flex;flex-direction:column;gap:5px;color:#fff;font-size:.78rem}
 .payment-details .existing-fields input{width:100%;padding:11px;border:1px solid #33465c;border-radius:10px;background:#07101c;color:#fff;font:inherit;direction:ltr;text-align:left}
 .payment-details .existing-fields input::placeholder{color:#9aa9bd}
+
+/* Centered payment-method layout and indicator spacing */
+.payment-method{align-items:center;text-align:center;padding:12px 36px;min-height:76px}
+.payment-method:after{right:12px;top:50%;transform:translateY(-50%)}
+.payment-method .payment-brand-row{justify-content:center}
+.payment-method .method-title,.payment-method .method-desc{text-align:center}
+.payment-method .tabby-logo{margin:2px auto}

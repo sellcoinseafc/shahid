@@ -18,3 +18,20 @@
 @keyframes featureReveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @keyframes featureShimmer{0%,70%,100%{transform:translateX(-120%)}85%{transform:translateX(120%)}}
 @media(prefers-reduced-motion:reduce){.feature-item,.feature-terms{animation:none;opacity:1}.subscription-features:before,.rmz-checkout-trigger:before{animation:none;transition:none}.rmz-checkout-trigger{transition:none}}
+
+/* Payment method selection */
+.payment-methods{display:grid;gap:10px;margin:14px 0}
+.payment-method{width:100%;text-align:right;color:var(--text);font-family:inherit;background:#0a111d;border:1px solid #26384a;border-radius:15px;padding:14px;cursor:pointer;display:flex;flex-direction:column;gap:7px;transition:border-color .2s,background .2s,transform .2s}
+.payment-method:hover{border-color:rgba(0,224,150,.55);transform:translateY(-1px)}
+.payment-method[aria-pressed="true"]{border-color:var(--green);background:linear-gradient(145deg,#102331,#0a111d);box-shadow:0 0 0 1px rgba(0,224,150,.18)}
+.method-title{font-weight:900;font-size:.95rem}.method-desc{color:var(--muted);font-size:.75rem}
+.payment-brand-row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.brand{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#172033;border-radius:7px;padding:5px 9px;font-size:.72rem;font-weight:900;direction:ltr;min-height:28px}
+.brand.apple{background:#111;color:#fff;border:1px solid #555}.brand.mada{color:#167a51}.brand.visa{color:#153a8a;font-style:italic}.brand.master{color:#111}.brand.stc{background:#5b2b8c;color:#fff}.brand.tabby{background:#b6f1d1;color:#073b2a;font-size:.9rem;width:max-content}
+.payment-details{border:1px solid var(--border);border-radius:14px;padding:13px;margin:10px 0;background:#0a111d;font-size:.82rem;line-height:1.8}
+.payment-details h3{font-size:.95rem;margin:0 0 8px}.payment-details p{margin:5px 0;color:var(--muted)}
+.payment-details .detail-warning{color:#fbbf24}
+.payment-action-area{margin-top:10px}
+.payment-action-area button{width:100%;border:0;border-radius:12px;padding:12px;font-family:inherit;font-weight:900;background:var(--green);color:#04111b}
+.payment-action-area input[type=file]{width:100%;margin:10px 0;color:var(--muted)}
+@media(max-width:360px){.payment-brand-row{gap:5px}.brand{font-size:.65rem;padding:4px 6px}}

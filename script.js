@@ -17,6 +17,22 @@ function openInstallmentWhatsApp() {
 يرجى تزويدي برابط الدفع والتفعيل المباشر.`);
     window.open(`https://wa.me/${phone}?text=${msg}`, '_blank', 'noopener,noreferrer');
 }
+
+function animateOfferPrice(el, start, end) {
+    const from = Number(start), to = Number(end);
+    if (!el || !Number.isFinite(from) || !Number.isFinite(to)) { if(el) el.textContent=String(end); return; }
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent=to.toLocaleString('ar-SA'); return; }
+    const duration=850, startTime=performance.now();
+    function frame(now){
+        const t=Math.min(1,(now-startTime)/duration);
+        const eased=1-Math.pow(1-t,3);
+        const value=Math.round(from+(to-from)*eased);
+        el.textContent=value.toLocaleString('ar-SA');
+        if(t<1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+}
+
 async function loadPublicPricing() {
     try {
         const r = await fetch('/api/content');
@@ -28,7 +44,11 @@ async function loadPublicPricing() {
         const oldPrice = Number(c.oldPrice ?? 130);
         const totalText = installmentTotal.toLocaleString('ar-SA', {maximumFractionDigits:2});
         const partText = (installmentTotal/4).toLocaleString('ar-SA', {maximumFractionDigits:2});
-        document.querySelectorAll('[data-price-main]').forEach(el => el.textContent = price.toLocaleString('ar-SA'));
+        
+        const mainPriceEl = document.querySelector('.pricing-purchase-box [data-price-main]');
+        const stickyPriceEls = document.querySelectorAll('.mobile-sticky-footer [data-price-main]');
+        if (mainPriceEl) animateOfferPrice(mainPriceEl, oldPrice, price);
+        stickyPriceEls.forEach(el => el.textContent = price.toLocaleString('ar-SA'));
         document.querySelectorAll('[data-installment-total]').forEach(el => el.textContent = totalText);
         document.querySelectorAll('[data-installment-part]').forEach(el => el.textContent = partText);
         document.querySelectorAll('[data-old-price]').forEach(el => el.textContent = oldPrice.toLocaleString('ar-SA'));

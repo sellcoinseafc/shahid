@@ -309,6 +309,15 @@
     </div>
 
     <!-- شريط سفلـي ثابت ومصغر جداً للجوال (بنفس تدرجات وألوان زر اطلب الآن) -->
+    <div id="infoPolicyModal" class="info-policy-modal" aria-hidden="true">
+        <div class="info-policy-backdrop" onclick="closeInfoModal()"></div>
+        <section class="info-policy-dialog" role="dialog" aria-modal="true" aria-labelledby="infoPolicyTitle">
+            <button class="info-policy-close" type="button" onclick="closeInfoModal()" aria-label="إغلاق">×</button>
+            <h2 id="infoPolicyTitle"></h2>
+            <div id="infoPolicyContent"></div>
+        </section>
+    </div>
+
     <div class="mobile-sticky-footer">
         <div class="mobile-price-wrap">
             <span class="mob-curr"><span data-price-main>69</span> ر.س</span>

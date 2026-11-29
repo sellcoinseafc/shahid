@@ -64,3 +64,6 @@
 .payment-method .payment-brand-row{justify-content:center}
 .payment-method .method-title,.payment-method .method-desc{text-align:center}
 .payment-method .tabby-logo{margin:2px auto}
+
+/* Explicitly respect hidden on the existing-account form */
+.payment-details .existing-fields[hidden]{display:none!important}

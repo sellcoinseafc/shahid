@@ -2,13 +2,38 @@ if (typeof lucide !== 'undefined') {
     lucide.createIcons();
 }
 
+let installmentTotal=69;
 function openInstallmentWhatsApp() {
     const phone = "966551040375";
     const prodName = 'اشتراك شاهد VIP (3 أشهر)';
-    const msg = encodeURIComponent(`مرحباً متجر Nexorasa 👋\nأرغب بتقسيط منتج: ${prodName}\nعبر خدمة التقسيط (تمارا / تابي)\nالإجمالي: 69 ريال\n\nيرجى تزويدي برابط الدفع والتفعيل المباشر.`);
+    const part = installmentTotal / 4;
+    const msg = encodeURIComponent(`مرحباً متجر Nexorasa 👋
+أرغب بتقسيط منتج: ${prodName}
+عبر خدمة التقسيط (تمارا / تابي)
+إجمالي التقسيط: ${installmentTotal.toFixed(2)} ريال
+عدد الدفعات: 4
+قيمة كل دفعة: ${part.toFixed(2)} ريال
+
+يرجى تزويدي برابط الدفع والتفعيل المباشر.`);
     window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
 }
-
+async function loadPublicPricing() {
+    try {
+        const r = await fetch('/api/content');
+        if (!r.ok) return;
+        const d = await r.json();
+        const c = d.content || {};
+        installmentTotal = Number(c.installmentTotal ?? c.price ?? 69);
+        const price = Number(c.price ?? 69);
+        const oldPrice = Number(c.oldPrice ?? 130);
+        const totalText = installmentTotal.toLocaleString('ar-SA', {maximumFractionDigits:2});
+        const partText = (installmentTotal/4).toLocaleString('ar-SA', {maximumFractionDigits:2});
+        document.querySelectorAll('[data-price-main]').forEach(el => el.textContent = price.toLocaleString('ar-SA'));
+        document.querySelectorAll('[data-installment-total]').forEach(el => el.textContent = totalText);
+        document.querySelectorAll('[data-installment-part]').forEach(el => el.textContent = partText);
+        document.querySelectorAll('[data-old-price]').forEach(el => el.textContent = oldPrice.toLocaleString('ar-SA'));
+    } catch (e) {}
+}
 function openDirectWhatsApp() {
     const phone = "966551040375";
     const msg = encodeURIComponent(`مرحباً متجر Nexorasa 👋\nأستفسر عن اشتراك شاهد VIP وأحتاج المساعدة.`);

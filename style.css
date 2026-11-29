@@ -680,3 +680,19 @@ body {
 .price-triplet-row .discount-percent-badge{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;min-width:0!important;color:#fff!important}
 .price-triplet-row .discount-percent-badge span{display:block!important;color:#cbd5e1!important;font-size:.95rem!important;font-weight:800!important}
 .price-triplet-row .discount-percent-badge strong{display:block!important;color:#00e096!important;font-size:1.35rem!important;font-weight:1000!important}
+
+/* Redesigned offer presentation: matched price panels with a floating savings ribbon */
+.price-triplet-row{grid-template-columns:minmax(0,1fr) minmax(66px,.62fr) minmax(0,1fr)!important;gap:8px!important;align-items:center!important;padding:14px!important;background:linear-gradient(135deg,rgba(8,18,31,.98),rgba(15,28,39,.92))!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:20px!important}
+.price-before-block,.price-after-block{min-height:108px!important;padding:11px 6px!important;border-radius:15px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:7px!important;text-align:center!important}
+.price-before-block{border:1px solid rgba(255,92,92,.48)!important;background:linear-gradient(155deg,rgba(120,36,43,.28),rgba(24,17,27,.8))!important}
+.price-after-block{border:1px solid rgba(0,225,155,.55)!important;background:linear-gradient(155deg,rgba(0,110,82,.28),rgba(8,26,32,.8))!important;box-shadow:inset 0 0 16px rgba(0,225,155,.06)!important}
+.price-before-block .price-label,.price-after-block .price-label{font-size:.9rem!important;color:#dce4ed!important;font-weight:800!important}
+.price-before-block .old-price-tag,.price-triplet-row .current-price-main{font-size:1.55rem!important;font-weight:1000!important;line-height:1.15!important;letter-spacing:0!important;white-space:nowrap!important;display:flex!important;align-items:baseline!important;justify-content:center!important;gap:4px!important;margin:0!important}
+.price-before-block .old-price-tag{color:#f1f3f6!important;opacity:1!important;text-decoration:line-through!important}
+.price-before-block .old-price-tag span,.price-triplet-row .current-price-main span:first-child{font-size:inherit!important;font-weight:inherit!important}
+.price-triplet-row .current-price-main{color:#00e096!important}
+.price-triplet-row .current-price-main span:last-child{font-size:.78rem!important;font-weight:900!important}
+.price-triplet-row .discount-percent-badge{padding:8px 4px!important;min-width:0!important;background:linear-gradient(180deg,#00e096,#00bfa9)!important;border:0!important;border-radius:12px!important;color:#06221e!important;box-shadow:0 5px 14px rgba(0,224,150,.18)!important;transform:rotate(-3deg)!important;text-align:center!important}
+.price-triplet-row .discount-percent-badge span{color:#063b33!important;font-size:.76rem!important;font-weight:900!important}
+.price-triplet-row .discount-percent-badge strong{color:#052b25!important;font-size:1.15rem!important;font-weight:1000!important;white-space:nowrap!important}
+@media(max-width:380px){.price-triplet-row{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important;gap:5px!important;padding:10px!important}.price-before-block,.price-after-block{min-height:100px!important;padding:9px 4px!important}.price-before-block .old-price-tag,.price-triplet-row .current-price-main{font-size:1.5rem!important}.price-before-block .price-label,.price-after-block .price-label{font-size:.82rem!important}.price-triplet-row .current-price-main span:last-child{font-size:.72rem!important}.price-triplet-row .discount-percent-badge{border-radius:10px!important;padding:7px 2px!important}.price-triplet-row .discount-percent-badge strong{font-size:1rem!important}}

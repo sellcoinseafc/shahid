@@ -1,0 +1,2 @@
+// RMZ Embed is intentionally used as provided. Payment status/confirmation is not inferred from client-side signals.
+document.addEventListener('DOMContentLoaded',()=>{const button=document.querySelector('.rmz-checkout-trigger');if(button){button.setAttribute('data-rmz-theme','auto');}});

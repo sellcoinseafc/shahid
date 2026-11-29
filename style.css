@@ -703,3 +703,13 @@ body {
 .price-before-block .old-price-tag{font-size:1.28rem!important}
 .price-before-block .old-price-tag span{font-size:inherit!important}
 @media(max-width:380px){.price-before-block .old-price-tag{font-size:1.2rem!important}}
+
+/* Subtle alternating motion for promotional tiles, with reduced-motion support */
+@keyframes offerTiltLeftRight{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.price-triplet-row .discount-percent-badge,.price-before-block,.price-after-block{animation:offerTiltLeftRight 3.6s ease-in-out infinite!important;transform-origin:center center!important}
+.price-before-block{min-height:96px!important;padding:8px 5px!important}
+.price-before-block .price-label{font-size:.82rem!important}
+.price-before-block .old-price-tag{font-size:1.05rem!important}
+.price-before-block .old-price-tag span{font-size:inherit!important}
+@media(max-width:380px){.price-before-block{min-height:88px!important;padding:7px 4px!important}.price-before-block .price-label{font-size:.76rem!important}.price-before-block .old-price-tag{font-size:1rem!important}}
+@media(prefers-reduced-motion:reduce){.price-triplet-row .discount-percent-badge,.price-before-block,.price-after-block{animation:none!important}}

@@ -783,3 +783,16 @@ body {
 .compact-activation p{font-size:.65rem!important;line-height:1.55!important;color:#9eacbd!important;margin:0!important}
 .compact-activation .activation-icon-col{display:flex!important;align-items:center!important;justify-content:center!important;color:#00d99a!important;flex:0 0 auto!important}
 .compact-activation .activation-icon-col svg{width:20px!important;height:20px!important}
+
+
+/* Latest offer styling: bright title, left-side vertical savings, and animated price count */
+.product-price-card-title h3{color:#fff!important}
+.price-triplet-row.corner-old-price{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-areas:"price savings"!important;align-items:center!important;justify-items:center!important;gap:0!important;padding:14px 16px!important}
+.price-triplet-row.corner-old-price .price-after-block{grid-area:price!important;justify-self:center!important}
+.price-triplet-row.corner-old-price .discount-percent-badge{grid-area:savings!important;justify-self:center!important;align-self:center!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;white-space:nowrap!important;padding:6px 12px!important;border-right:2px solid rgba(0,224,150,.35)!important}
+.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:1.05rem!important;color:#cbd5e1!important}
+.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1.55rem!important;color:#00e096!important;font-weight:1000!important}
+.price-promo-copy{margin:3px 2px 2px!important;padding:10px 12px!important;text-align:center!important;font-size:.82rem!important;line-height:1.8!important;color:#cbd5e1!important;background:rgba(0,224,150,.045)!important;border:1px solid rgba(0,224,150,.16)!important;border-radius:12px!important}
+.price-promo-copy .promo-old{text-decoration:line-through!important;color:#8995a5!important}
+.price-promo-copy strong{color:#00e096!important;font-weight:900!important}
+@media(max-width:380px){.price-triplet-row.corner-old-price{padding:12px!important}.price-triplet-row.corner-old-price .discount-percent-badge{padding:4px 8px!important}.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.9rem!important}.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1.35rem!important}.price-promo-copy{font-size:.76rem!important;padding:8px 10px!important}}

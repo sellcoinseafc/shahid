@@ -696,3 +696,10 @@ body {
 .price-triplet-row .discount-percent-badge span{color:#063b33!important;font-size:.76rem!important;font-weight:900!important}
 .price-triplet-row .discount-percent-badge strong{color:#052b25!important;font-size:1.15rem!important;font-weight:1000!important;white-space:nowrap!important}
 @media(max-width:380px){.price-triplet-row{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important;gap:5px!important;padding:10px!important}.price-before-block,.price-after-block{min-height:100px!important;padding:9px 4px!important}.price-before-block .old-price-tag,.price-triplet-row .current-price-main{font-size:1.5rem!important}.price-before-block .price-label,.price-after-block .price-label{font-size:.82rem!important}.price-triplet-row .current-price-main span:last-child{font-size:.72rem!important}.price-triplet-row .discount-percent-badge{border-radius:10px!important;padding:7px 2px!important}.price-triplet-row .discount-percent-badge strong{font-size:1rem!important}}
+
+/* User-requested refinement: slightly smaller crossed-out price and matching tilted offer tiles */
+.price-before-block{transform:rotate(-3deg)!important}
+.price-after-block{transform:rotate(-3deg)!important}
+.price-before-block .old-price-tag{font-size:1.28rem!important}
+.price-before-block .old-price-tag span{font-size:inherit!important}
+@media(max-width:380px){.price-before-block .old-price-tag{font-size:1.2rem!important}}

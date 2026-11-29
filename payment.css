@@ -41,3 +41,19 @@
 .payment-method[aria-pressed="true"]:after{border-color:var(--green);box-shadow:inset 0 0 0 4px #0a111d;background:var(--green)}
 .payment-brand-row img{height:30px;max-width:76px;width:auto;object-fit:contain;background:#fff;padding:4px;border-radius:6px}
 .tabby-logo{width:84px;height:34px;object-fit:contain;background:#fff;border-radius:7px;padding:4px}
+
+/* Refined payment cards and account-selection layout */
+.payment-methods{gap:7px;margin:10px 0}
+.payment-method{padding:10px 12px 10px 38px;gap:5px;border-radius:12px}
+.payment-method:after{right:12px;top:15px;width:15px;height:15px}
+.method-title{font-size:.86rem}
+.method-desc{font-size:.68rem}
+.payment-brand-row img{height:25px;max-width:65px;padding:3px}
+.tabby-logo{width:72px;height:29px}
+.payment-details .account-choice{display:flex;align-items:flex-start;gap:9px;padding:10px 11px;margin:8px 0;border:1px solid #26384a;border-radius:11px;background:#0d1725;color:#fff;font-size:.8rem;line-height:1.5}
+.payment-details .account-choice input{margin-top:4px;accent-color:var(--green);flex-shrink:0}
+.payment-details .account-help{font-size:.72rem;color:#fff;line-height:1.65;margin:5px 0 10px}
+.payment-details .existing-fields{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.payment-details .existing-fields label{display:flex;flex-direction:column;gap:5px;color:#fff;font-size:.78rem}
+.payment-details .existing-fields input{width:100%;padding:11px;border:1px solid #33465c;border-radius:10px;background:#07101c;color:#fff;font:inherit;direction:ltr;text-align:left}
+.payment-details .existing-fields input::placeholder{color:#9aa9bd}

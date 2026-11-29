@@ -721,3 +721,9 @@ body {
 .price-triplet-row.corner-old-price .price-after-block{flex:1!important;min-height:92px!important;max-width:190px!important}
 .price-triplet-row.corner-old-price .discount-percent-badge{flex-shrink:0!important}
 @media(max-width:380px){.price-triplet-row.corner-old-price{gap:12px!important;padding:23px 8px 10px!important}.corner-old-price-note{right:8px!important;font-size:.64rem!important}}
+
+/* Refinement: keep the offer tiles straight; add a slow, subtle shine to the current-price tile */
+.price-triplet-row.corner-old-price .price-after-block{transform:none!important;animation:none!important;position:relative!important;overflow:hidden!important}
+.price-triplet-row.corner-old-price .price-after-block:after{content:"";position:absolute;top:-35%;bottom:-35%;left:-45%;width:32%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),rgba(255,255,255,.28),rgba(255,255,255,.10),transparent);transform:skewX(-18deg);animation:priceTileShine 8s ease-in-out infinite;pointer-events:none}
+@keyframes priceTileShine{0%,68%,100%{left:-45%;opacity:0}72%{opacity:.15}82%{left:120%;opacity:.5}86%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.price-triplet-row.corner-old-price .price-after-block:after{animation:none!important}}

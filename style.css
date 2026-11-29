@@ -654,3 +654,16 @@ body {
 .price-triplet-row .current-price-main span{font-size:1.25rem!important;font-weight:900!important}
 .price-triplet-row .discount-percent-badge{min-width:72px!important;padding:10px 8px!important}
 @media(max-width:380px){.price-triplet-row{grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr)!important;gap:4px!important}.price-before-block .old-price-tag{font-size:1.55rem!important}.price-before-block .price-label,.price-after-block .price-label{font-size:.85rem!important}.price-triplet-row .current-price-main{font-size:3rem!important}.price-triplet-row .current-price-main span{font-size:1rem!important}.price-triplet-row .discount-percent-badge{min-width:62px!important;padding:8px 6px!important}}
+
+/* Harmonized price blocks: equal typography, red-before and green-after cards */
+.price-triplet-row{grid-template-columns:minmax(0,1fr) 72px minmax(0,1fr)!important;align-items:stretch!important;gap:10px!important}
+.price-before-block,.price-after-block{box-sizing:border-box!important;min-height:118px!important;padding:12px 8px!important;border-radius:14px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px!important;text-align:center!important}
+.price-before-block{border:1px solid rgba(239,68,68,.65)!important;background:linear-gradient(145deg,rgba(127,29,29,.34),rgba(35,12,20,.7))!important}
+.price-after-block{border:1px solid rgba(0,224,150,.65)!important;background:linear-gradient(145deg,rgba(0,112,75,.3),rgba(6,26,30,.75))!important}
+.price-before-block .price-label,.price-after-block .price-label{font-size:1rem!important;font-weight:900!important;color:#fff!important;white-space:nowrap!important}
+.price-before-block .old-price-tag,.price-triplet-row .current-price-main{font-size:2.45rem!important;font-weight:1000!important;line-height:1.1!important;letter-spacing:-.5px!important;white-space:nowrap!important;margin:0!important}
+.price-before-block .old-price-tag{color:#fff!important;text-decoration:line-through!important}
+.price-triplet-row .current-price-main{color:#00e096!important}
+.price-triplet-row .current-price-main span{font-size:1rem!important;font-weight:900!important}
+.price-triplet-row .discount-percent-badge{align-self:center!important;min-width:72px!important}
+@media(max-width:380px){.price-triplet-row{grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr)!important;gap:6px!important}.price-before-block,.price-after-block{min-height:108px!important;padding:10px 5px!important}.price-before-block .old-price-tag,.price-triplet-row .current-price-main{font-size:2.1rem!important}.price-before-block .price-label,.price-after-block .price-label{font-size:.88rem!important}.price-triplet-row .current-price-main span{font-size:.9rem!important}.price-triplet-row .discount-percent-badge{min-width:62px!important}}

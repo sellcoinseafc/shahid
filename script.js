@@ -15,7 +15,7 @@ function openInstallmentWhatsApp() {
 قيمة كل دفعة: ${part.toFixed(2)} ريال
 
 يرجى تزويدي برابط الدفع والتفعيل المباشر.`);
-    window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+    window.open(`https://wa.me/${phone}?text=${msg}`, '_blank', 'noopener,noreferrer');
 }
 async function loadPublicPricing() {
     try {
@@ -37,7 +37,7 @@ async function loadPublicPricing() {
 function openDirectWhatsApp() {
     const phone = "966551040375";
     const msg = encodeURIComponent(`مرحباً متجر Nexorasa 👋\nأستفسر عن اشتراك شاهد VIP وأحتاج المساعدة.`);
-    window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+    window.open(`https://wa.me/${phone}?text=${msg}`, '_blank', 'noopener,noreferrer');
 }
 
 function toggleFaq(element) {

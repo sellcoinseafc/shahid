@@ -727,3 +727,23 @@ body {
 .price-triplet-row.corner-old-price .price-after-block:after{content:"";position:absolute;top:-35%;bottom:-35%;left:-45%;width:32%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),rgba(255,255,255,.28),rgba(255,255,255,.10),transparent);transform:skewX(-18deg);animation:priceTileShine 8s ease-in-out infinite;pointer-events:none}
 @keyframes priceTileShine{0%,68%,100%{left:-45%;opacity:0}72%{opacity:.15}82%{left:120%;opacity:.5}86%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.price-triplet-row.corner-old-price .price-after-block:after{animation:none!important}}
+
+
+/* Option 10: promotional layout with the current price as the dominant visual */
+.pricing-purchase-box{gap:12px!important}
+.product-price-card-title{background:transparent!important;border:0!important;box-shadow:none!important;padding:4px 4px 8px!important;margin:0!important;text-align:center!important}
+.product-price-card-title:before{display:none!important}
+.product-price-card-title h3{font-size:.94rem!important;color:#d8e2ee!important;font-weight:800!important}
+.product-price-card-title p{font-size:.7rem!important;opacity:.75!important}
+.price-triplet-row.corner-old-price{display:grid!important;grid-template-columns:1fr auto!important;grid-template-areas:"old old" "price discount"!important;align-items:center!important;justify-items:center!important;gap:6px 12px!important;padding:12px 14px 14px!important;background:linear-gradient(145deg,rgba(0,224,150,.11),rgba(8,18,31,.97) 45%,rgba(0,191,255,.08))!important;border:1px solid rgba(0,224,150,.35)!important;border-radius:20px!important;box-shadow:0 8px 28px rgba(0,0,0,.25),inset 0 0 20px rgba(0,224,150,.035)!important}
+.corner-old-price-note{grid-area:old!important;position:static!important;justify-self:start!important;top:auto!important;right:auto!important;font-size:.68rem!important;opacity:.65!important;margin:0 0 2px!important}
+.price-triplet-row.corner-old-price .price-after-block{grid-area:price!important;flex:unset!important;max-width:none!important;width:100%!important;min-height:132px!important;border-radius:17px!important;border:1px solid rgba(0,224,150,.6)!important;background:linear-gradient(145deg,rgba(0,130,90,.34),rgba(5,20,28,.92))!important;box-shadow:0 0 22px rgba(0,224,150,.10),inset 0 0 18px rgba(0,224,150,.07)!important;gap:4px!important}
+.price-triplet-row.corner-old-price .price-after-block .price-label{font-size:.76rem!important;color:#b9d9d1!important;letter-spacing:.2px!important}
+.price-triplet-row.corner-old-price .current-price-main{font-size:3.8rem!important;line-height:1!important;font-weight:1000!important;letter-spacing:-2px!important;color:#fff!important;text-shadow:0 0 18px rgba(0,224,150,.32)!important;gap:4px!important}
+.price-triplet-row.corner-old-price .current-price-main span:first-child{font-size:inherit!important}
+.price-triplet-row.corner-old-price .current-price-main span:last-child{font-size:1rem!important;color:#bde9dd!important}
+.price-triplet-row.corner-old-price .discount-percent-badge{grid-area:discount!important;transform:none!important;animation:none!important;background:rgba(0,224,150,.12)!important;border:1px solid rgba(0,224,150,.38)!important;border-radius:14px!important;padding:12px 14px!important;min-width:84px!important;box-shadow:none!important}
+.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.72rem!important;color:#d2e9e3!important}
+.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1.45rem!important;color:#00e096!important}
+.price-triplet-row.corner-old-price .price-after-block:after{animation-duration:10s!important;opacity:.5!important}
+@media(max-width:380px){.price-triplet-row.corner-old-price{gap:5px 8px!important;padding:10px!important}.price-triplet-row.corner-old-price .price-after-block{min-height:120px!important}.price-triplet-row.corner-old-price .current-price-main{font-size:3.35rem!important}.price-triplet-row.corner-old-price .discount-percent-badge{min-width:76px!important;padding:10px!important}.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1.3rem!important}}

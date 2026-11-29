@@ -23,11 +23,19 @@
 <p class="feature-terms">يخضع الاشتراك لسياسات وشروط منصة شاهد.</p>
 </div>
 <div class="summary-price"><span>الإجمالي</span><strong>69 ريال</strong></div>
-<h2 class="payment-heading">إتمام الدفع</h2>
-<p class="payment-note">أكمل الدفع من خلال بوابة الدفع الآمنة.</p>
-<div class="rmz-checkout-area">
+<h2 class="payment-heading">اختر طريقة الدفع</h2>
+<p class="payment-note">اختر الطريقة المناسبة لإتمام طلبك.</p>
+<div class="payment-methods" role="radiogroup" aria-label="طرق الدفع">
+<button type="button" class="payment-method" data-method="bank" aria-pressed="false"><span class="method-title">تحويل بنكي</span><span class="method-desc">تحويل إلى الحساب البنكي</span></button>
+<button type="button" class="payment-method" data-method="barq" aria-pressed="false"><span class="method-title">برق</span><span class="method-desc">تحويل إلى رقم الجوال</span></button>
+<button type="button" class="payment-method" data-method="online" aria-pressed="false"><span class="method-title">دفع إلكتروني</span><span class="payment-brand-row"><span class="brand apple">Apple Pay</span><span class="brand mada">mada</span><span class="brand visa">VISA</span><span class="brand master">Mastercard</span><span class="brand stc">STC Pay</span></span></button>
+<button type="button" class="payment-method" data-method="tabby" aria-pressed="false"><span class="method-title">التقسيط</span><span class="brand tabby">tabby</span><span class="method-desc">الدفع عبر منصة التقسيط</span></button>
+</div>
+<div class="payment-details" id="payment-details" hidden></div>
+<div class="rmz-checkout-area" id="rmz-area" hidden>
 <button type="button" class="rmz-checkout-trigger" data-rmz-product="29956" data-rmz-key="rmz_pk_1701_hYJycm6zIUMEdb491fVxML2D" data-rmz-theme="auto" data-rmz-config='{"hideQuantity":true,"hideCoupon":true}'>إتمام الدفع</button>
 </div>
+<div class="payment-action-area" id="payment-action-area" hidden></div>
 <p class="checkout-help">إذا واجهتك مشكلة، <a href="https://wa.me/966551040375">تواصل معنا عبر الواتساب</a>.</p>
 </section><footer>© Nexorasa</footer>
 </main>

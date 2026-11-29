@@ -675,3 +675,8 @@ body {
 .price-triplet-row .current-price-main span:first-child{font-size:inherit!important;font-weight:inherit!important;line-height:inherit!important}
 .price-triplet-row .current-price-main span:last-child{font-size:.82rem!important;font-weight:900!important;line-height:inherit!important}
 @media(max-width:380px){.price-before-block .old-price-tag,.price-triplet-row .current-price-main{font-size:1.55rem!important}.price-triplet-row .current-price-main span:last-child{font-size:.75rem!important}}
+
+/* Savings amount badge styled as plain text, not price-card frame */
+.price-triplet-row .discount-percent-badge{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;min-width:0!important;color:#fff!important}
+.price-triplet-row .discount-percent-badge span{display:block!important;color:#cbd5e1!important;font-size:.95rem!important;font-weight:800!important}
+.price-triplet-row .discount-percent-badge strong{display:block!important;color:#00e096!important;font-size:1.35rem!important;font-weight:1000!important}

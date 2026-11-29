@@ -218,6 +218,28 @@ const policyContents = {
 };
 function showInfo(type){openPolicyModal(policyContents[type]);}
 function showPolicy(type){openPolicyModal(policyContents[type]);}
-function openPolicyModal(item){const modal=document.getElementById('infoPolicyModal');if(!modal||!item)return;document.getElementById('infoPolicyTitle').textContent=item.title;document.getElementById('infoPolicyContent').innerHTML=item.content;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');}
-function closeInfoModal(){const modal=document.getElementById('infoPolicyModal');if(!modal)return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');}
+let lastModalTrigger=null;
+function openPolicyModal(item){
+    const modal=document.getElementById('infoPolicyModal');
+    const title=document.getElementById('infoPolicyTitle');
+    const content=document.getElementById('infoPolicyContent');
+    const closeBtn=modal?.querySelector('.info-policy-close');
+    if(!modal||!title||!content||!item)return;
+    lastModalTrigger=document.activeElement;
+    title.textContent=item.title;
+    content.innerHTML=item.content;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.classList.add('modal-open');
+    closeBtn?.focus();
+}
+function closeInfoModal(){
+    const modal=document.getElementById('infoPolicyModal');
+    if(!modal)return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('modal-open');
+    if(lastModalTrigger&&typeof lastModalTrigger.focus==='function')lastModalTrigger.focus();
+    lastModalTrigger=null;
+}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeInfoModal();});

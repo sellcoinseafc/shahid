@@ -622,3 +622,7 @@ body {
 .click-here-link{border:1px solid #b8c2cf!important;background:rgba(255,255,255,.07)!important}
 .inst-bottom-highlight{color:#fff!important;border:1px solid #b8c2cf!important;background:rgba(255,255,255,.07)!important}
 .inst-bottom-highlight strong{color:#fff!important}
+
+/* Stronger mobile price emphasis */
+.current-price-main{font-size:3.2rem!important;font-weight:1000!important;line-height:1.05!important;letter-spacing:-1px!important}
+.current-price-main span{font-size:1.25rem!important;font-weight:900!important}

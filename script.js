@@ -157,7 +157,13 @@ function rotateSingleReview() {
     setTimeout(() => {
         const currentItem = masterReviewsList[reviewPointer];
         textEl.innerText = currentItem.comment;
-        authorEl.innerHTML = `<span>${currentItem.name}</span> — <span class="verified-label-dark">(عميل موثق ✔️)</span>`;
+        authorEl.replaceChildren();
+        const nameSpan = document.createElement('span');
+        nameSpan.textContent = currentItem.name;
+        const verifiedSpan = document.createElement('span');
+        verifiedSpan.className = 'verified-label-dark';
+        verifiedSpan.textContent = '(عميل موثق ✔️)';
+        authorEl.append(nameSpan, document.createTextNode(' — '), verifiedSpan);
         card.style.opacity = '1';
         reviewPointer = (reviewPointer + 1) % masterReviewsList.length;
     }, 400);

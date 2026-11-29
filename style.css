@@ -798,9 +798,10 @@ body {
 @media(max-width:380px){.price-triplet-row.corner-old-price{padding:12px!important}.price-triplet-row.corner-old-price .discount-percent-badge{padding:4px 8px!important}.price-triplet-row.corner-old-price .discount-percent-badge span{font-size:.9rem!important}.price-triplet-row.corner-old-price .discount-percent-badge strong{font-size:1.35rem!important}.price-promo-copy{font-size:.76rem!important;padding:8px 10px!important}}
 
 /* Header trust badge, business hours and policy modal */
-.header-trust-hours{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:9px}
-.header-info-pill{display:flex;align-items:center;gap:6px;border:1px solid rgba(0,224,150,.28);border-radius:999px;background:rgba(0,224,150,.06);color:#fff;padding:7px 11px;font-size:.7rem;font-weight:800;cursor:pointer}
-.header-info-pill svg{width:16px;height:16px;color:#00e096}
+.header-trust-hours{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:9px}
+.header-info-pill{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(0,224,150,.28);border-radius:50%;background:rgba(0,224,150,.06);color:#fff;padding:0;cursor:pointer;transition:background .2s,transform .2s}
+.header-info-pill:hover{background:rgba(0,224,150,.15);transform:translateY(-1px)}
+.header-info-pill svg{width:19px;height:19px;color:#00e096}
 .hours-pill{border-color:rgba(255,255,255,.15);background:rgba(255,255,255,.04)}
 .hours-pill svg{color:#cbd5e1}
 .footer-policy-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 0 12px}
@@ -810,7 +811,7 @@ body {
 .info-policy-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(4px)}
 .info-policy-dialog{position:relative;width:100%;max-width:440px;max-height:85vh;overflow:auto;background:#0d1522;border:1px solid rgba(0,224,150,.28);border-radius:18px;padding:20px 16px;box-shadow:0 20px 60px rgba(0,0,0,.5);color:#fff}
 .info-policy-dialog h2{font-size:1rem;font-weight:900;margin:0 0 14px;padding:0 30px 10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
-.info-policy-dialog p,.info-policy-dialog li{font-size:.78rem;line-height:1.85;color:#c5d0df;margin-bottom:9px}
+.info-policy-dialog p,.info-policy-dialog li{font-size:.78rem;line-height:1.85;color:#ffffff;margin-bottom:9px}
 .info-policy-dialog h3{font-size:.85rem;margin:14px 0 8px;color:#fff}
 .info-policy-close{position:absolute;left:12px;top:10px;border:0;background:rgba(255,255,255,.08);color:white;border-radius:9px;width:32px;height:32px;font-size:1.4rem;cursor:pointer}
 body.modal-open{overflow:hidden}

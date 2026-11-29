@@ -626,3 +626,11 @@ body {
 /* Stronger mobile price emphasis */
 .current-price-main{font-size:3.2rem!important;font-weight:1000!important;line-height:1.05!important;letter-spacing:-1px!important}
 .current-price-main span{font-size:1.25rem!important;font-weight:900!important}
+
+/* Premium product title card inside the pricing area */
+.product-price-card-title{position:relative;overflow:hidden;padding:14px 13px 12px;margin-bottom:2px;border:1px solid rgba(190,205,220,.32);border-radius:15px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(9,17,29,.92));box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 6px 18px rgba(0,0,0,.18);text-align:right}
+.product-price-card-title:before{content:"";position:absolute;right:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,#00e096,#00bfff);border-radius:3px}
+.product-price-card-title .product-card-kicker{display:inline-block;color:#aebdce;font-size:.68rem;font-weight:800;letter-spacing:.3px;margin-bottom:4px}
+.product-price-card-title h3{color:#fff;font-size:1.05rem;font-weight:900;line-height:1.5;margin:0}
+.product-price-card-title p{color:#b6c3d2;font-size:.72rem;font-weight:600;margin:3px 0 0}
+@media(max-width:360px){.product-price-card-title h3{font-size:.96rem}}

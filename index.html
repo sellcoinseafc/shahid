@@ -64,9 +64,9 @@
                 <img src="https://res.cloudinary.com/g78zhcv4/image/upload/f_auto/q_auto/file_000000003a2c81f48420c03c5af4a0e7.png" alt="Nexorasa Logo" class="master-logo-img">
                 <span class="master-logo-sub">وجهتك للاشتراكات الرقمية</span>
             <div class="header-trust-hours">
-                <button type="button" class="header-info-pill trusted-pill" aria-label="متجر موثوق" title="متجر موثوق" onclick="showInfo('trusted')"><i data-lucide="badge-check"></i></button>
-                <button type="button" class="header-info-pill hours-pill" aria-label="ساعات العمل" title="ساعات العمل" onclick="showInfo('hours')"><i data-lucide="clock-3"></i></button>
-                <button type="button" class="header-info-pill hours-pill" aria-label="خدمة العملاء" title="خدمة العملاء" onclick="showInfo('customer')"><i data-lucide="headset"></i></button>
+                <button type="button" class="header-info-pill trusted-pill" aria-label="متجر موثوق" title="متجر موثوق" data-policy="trusted"><i data-lucide="badge-check"></i></button>
+                <button type="button" class="header-info-pill hours-pill" aria-label="ساعات العمل" title="ساعات العمل" data-policy="hours"><i data-lucide="clock-3"></i></button>
+                <button type="button" class="header-info-pill hours-pill" aria-label="خدمة العملاء" title="خدمة العملاء" data-policy="customer"><i data-lucide="headset"></i></button>
             </div>
             </div>
         </header>
@@ -223,7 +223,7 @@
 
         <!-- زر التواصل عبر الواتساب المباشر -->
         <div class="whatsapp-floating-section">
-            <button type="button" class="btn-whatsapp-direct" onclick="openDirectWhatsApp()">
+            <button type="button" class="btn-whatsapp-direct" data-action="whatsapp">
                 <i data-lucide="message-circle" size="20"></i>
                 <span>تواصل معنا عبر الواتساب</span>
             </button>
@@ -281,7 +281,7 @@
             <h3 class="section-title-center">الأسئلة الشائعة</h3>
             <div class="faq-list">
                 <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">
+                    <div class="faq-question" data-action="faq">
                         <span>كيف يتم تفعيل اشتراك شاهد VIP؟</span>
                         <i data-lucide="chevron-down" size="18"></i>
                     </div>
@@ -290,7 +290,7 @@
                     </div>
                 </div>
                 <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">
+                    <div class="faq-question" data-action="faq">
                         <span>هل الاشتراك آمن ومضمون طوال المدة؟</span>
                         <i data-lucide="chevron-down" size="18"></i>
                     </div>
@@ -299,7 +299,7 @@
                     </div>
                 </div>
                 <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">
+                    <div class="faq-question" data-action="faq">
                         <span>ما هي طرق الدفع المتاحة في المتجر؟</span>
                         <i data-lucide="chevron-down" size="18"></i>
                     </div>
@@ -308,7 +308,7 @@
                     </div>
                 </div>
                 <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">
+                    <div class="faq-question" data-action="faq">
                         <span>كم يستغرق وقت تفعيل الطلب؟</span>
                         <i data-lucide="chevron-down" size="18"></i>
                     </div>
@@ -317,7 +317,7 @@
                     </div>
                 </div>
                 <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">
+                    <div class="faq-question" data-action="faq">
                         <span>هل يمكن المشاهدة على جهازين في الوقت نفسه؟</span>
                         <i data-lucide="chevron-down" size="18"></i>
                     </div>
@@ -331,10 +331,10 @@
         <!-- حقوق النشر في الأسفل -->
         <footer class="footer-copyright-box">
             <nav class="footer-policy-links" aria-label="سياسات المتجر">
-                <button type="button" onclick="showPolicy('privacy')">سياسة الخصوصية</button>
-                <button type="button" onclick="showPolicy('refund')">الاسترجاع والاستبدال</button>
-                <button type="button" onclick="showPolicy('terms')">الشروط والأحكام</button>
-                <button type="button" onclick="showPolicy('activation')">سياسة تفعيل الاشتراك</button>
+                <button type="button" data-policy="privacy">سياسة الخصوصية</button>
+                <button type="button" data-policy="refund">الاسترجاع والاستبدال</button>
+                <button type="button" data-policy="terms">الشروط والأحكام</button>
+                <button type="button" data-policy="activation">سياسة تفعيل الاشتراك</button>
             </nav>
             <p>جميع الحقوق محفوظة لـ Nexorasa 2026</p>
         </footer>
@@ -343,9 +343,9 @@
 
     <!-- شريط سفلـي ثابت ومصغر جداً للجوال (بنفس تدرجات وألوان زر اطلب الآن) -->
     <div id="infoPolicyModal" class="info-policy-modal" aria-hidden="true">
-        <div class="info-policy-backdrop" onclick="closeInfoModal()"></div>
+        <div class="info-policy-backdrop" data-action="close-policy"></div>
         <section class="info-policy-dialog" role="dialog" aria-modal="true" aria-labelledby="infoPolicyTitle">
-            <button class="info-policy-close" type="button" onclick="closeInfoModal()" aria-label="إغلاق">×</button>
+            <button class="info-policy-close" type="button" data-action="close-policy" aria-label="إغلاق">×</button>
             <h2 id="infoPolicyTitle"></h2>
             <div id="infoPolicyContent"></div>
         </section>

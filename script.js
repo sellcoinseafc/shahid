@@ -78,8 +78,8 @@ const policyContents = {
  terms:{title:"الشروط والأحكام – Nexorasa",content:`<h3>1. مقدمة</h3><p>باستخدام المتجر أو إتمام الطلب، يوافق العميل على الشروط والأحكام بعد الاطلاع عليها.</p><h3>2. طبيعة المنتجات</h3><p>يقدم المتجر منتجات وخدمات رقمية، وتخضع آلية تنفيذها لوصف المنتج.</p><h3>3. مسؤولية العميل قبل الشراء</h3><p>يتأكد العميل من ملاءمة المنتج وقراءة وصفه وسعره وتفاصيله قبل إتمام الشراء.</p><h3>4. صحة المعلومات</h3><p>يلتزم العميل بتقديم معلومات صحيحة ودقيقة، ويتحمل آثار المعلومات غير الصحيحة أو الناقصة التي تؤثر على التنفيذ.</p><h3>5. الدفع وتنفيذ الطلب</h3><p>يبدأ تنفيذ الطلب بعد تأكيد الدفع أو العملية وفق وسيلة الدفع. وقد يتوقف التنفيذ مؤقتًا عند وجود مشكلة أو حاجة للتحقق.</p><h3>6. المنتجات الرقمية</h3><p>قد يتم تنفيذ أو تفعيل المنتجات الرقمية مباشرة أو وفق آلية المنتج. ولا يلغى الطلب بعد التنفيذ لمجرد تغيير الرأي، مع مراعاة الحقوق النظامية.</p><h3>7. بيانات الحساب</h3><p>إذا تطلب التنفيذ بيانات الحساب، يلتزم العميل بتوفير البيانات اللازمة، ويقتصر استخدام المتجر عليها بما يلزم لتنفيذ الخدمة وفق سياسة الخصوصية.</p><h3>8. مسؤولية العميل عن الحساب</h3><p>يتحمل العميل مسؤولية المحافظة على حسابه واستخدامه بعد التنفيذ، ولا يسري ذلك على الحالات الناتجة عن تقصير المتجر أو المسؤوليات النظامية.</p><h3>9. حدود المسؤولية</h3><p>لا يتحمل المتجر الأعطال أو الانقطاعات أو التغييرات لدى المنصات الخارجية الخارجة عن سيطرته، دون الإخلال بمسؤولياته عن الخدمة المقدمة.</p><h3>10. إساءة الاستخدام</h3><p>يجوز رفض أو تعليق الطلبات المرتبطة بالاحتيال أو إساءة الاستخدام أو مخالفة الشروط، مع مراعاة حقوق العميل والأنظمة.</p><h3>11. الأسعار والعروض</h3><p>يجوز تحديث الأسعار والعروض للطلبات المستقبلية. وتتعامل الحالات المرتبطة بالأخطاء الواضحة وفق الأنظمة.</p><h3>12. التواصل</h3><p>يتواصل العميل عبر القنوات المعتمدة، وقد يطلب المتجر معلومات لازمة للتحقق أو معالجة المشكلة.</p><h3>13. التعديلات</h3><p>يجوز تحديث الشروط ونشر النسخة المحدثة للمستقبل وفق الأنظمة.</p><h3>14. الالتزام بالأنظمة</h3><p>تخضع تعاملات المتجر للأنظمة المعمول بها في المملكة العربية السعودية، ولا يسقط أي بند حقًا نظاميًا للعميل.</p><h3>15. الموافقة</h3><p>إتمام الطلب يعني الاطلاع على وصف المنتج والسياسات والشروط ذات الصلة والموافقة عليها.</p>`},
  activation:{title:"سياسة تفعيل الاشتراك – Nexorasa",content:`<h3>1. طرق التفعيل</h3><p>يوفر المتجر خيارين: تسليم العميل حسابًا جديدًا من المتجر مع الاشتراك، أو تفعيل الاشتراك على حساب العميل الشخصي باستخدام بيانات لازمة قد تشمل البريد الإلكتروني وكلمة المرور، وفق اختيار العميل والاتفاق على الطلب.</p><h3>2. قيود منصة شاهد</h3><p>تخضع الاشتراكات لسياسات وشروط منصة شاهد، بما في ذلك قيود المشاهدة والأجهزة ومواقع الاستخدام وأي تحديثات تطرأ على المنصة.</p><h3>3. مسؤولية العميل عن الاستخدام</h3><p>يلتزم العميل باستخدام الاشتراك وفق شروط المنصة، وقد تفرض المنصة قيودًا أو إجراءات عند الاستخدام المخالف. ولا يتحمل المتجر مسؤولية المشكلات الناشئة عن استخدام مخالف لقيود المنصة، مع مراعاة مسؤولية المتجر عن تنفيذ الخدمة.</p><h3>4. الحسابات المقدمة من المتجر</h3><p>يتحمل العميل مسؤولية المحافظة على بيانات الحساب واستخدامه بعد تسليمه، مع استمرار التزامات المتجر المتعلقة بالخدمة والمدة المتفق عليها.</p><h3>5. التفعيل على حساب العميل</h3><p>يلتزم العميل بتقديم بيانات صحيحة والتأكد من قابلية حسابه للتفعيل. وقد يتأخر التنفيذ أو يتعذر بسبب قيود أو عوائق لدى المنصة أو الحساب، ويتواصل المتجر لمعالجة الحالة أو الاتفاق على بديل مناسب.</p><h3>6. مدة الاشتراك</h3><p>تبدأ المدة وفق تاريخ التفعيل الفعلي أو التفاصيل المعلنة للمنتج. ولا يعفي نجاح التفعيل المتجر من التزاماته المتعلقة بالمدة أو ضماناته المعلنة.</p><h3>7. التغييرات الخارجية</h3><p>قد تؤثر تحديثات المنصة على الخدمة، وتعالج الحالات المتأثرة وفق طبيعة المشكلة والالتزامات والأنظمة.</p><h3>8. الدعم الفني</h3><p>يقدم المتجر الدعم للمشكلات المتعلقة بالتفعيل أو الخدمة المباعة، ولا يضمن تجاوز القيود أو الإمكانيات التي تحددها المنصة.</p><h3>9. الموافقة</h3><p>إتمام الطلب يعني موافقة العميل على طريقة التفعيل المختارة وقيود المنصة والسياسة، دون الإخلال بحقوقه النظامية.</p>`}
 };;
-function showInfo(type){openPolicyModal(policyContents[type]);}
-function showPolicy(type){openPolicyModal(policyContents[type]);}
+function showInfo(type){if(Object.hasOwn(policyContents,type))openPolicyModal(policyContents[type]);}
+function showPolicy(type){showInfo(type);}
 let lastModalTrigger=null;
 function openPolicyModal(item){
     const modal=document.getElementById('infoPolicyModal');
@@ -89,7 +89,24 @@ function openPolicyModal(item){
     if(!modal||!title||!content||!item)return;
     lastModalTrigger=document.activeElement;
     title.textContent=item.title;
-    content.innerHTML=item.content;
+    content.replaceChildren();
+    const parsed=new DOMParser().parseFromString(item.content,'text/html');
+    function copySafe(node,parent){
+      if(node.nodeType===3){parent.append(document.createTextNode(node.textContent));return;}
+      if(node.nodeType!==1)return;
+      const tag=node.tagName.toLowerCase();
+      if(!['p','h3','strong','a'].includes(tag))return;
+      const el=document.createElement(tag);
+      if(tag==='a'){
+        const href=node.getAttribute('href');
+        if(href!=='https://wa.me/966551040375')return;
+        el.href=href;el.target='_blank';el.rel='noopener noreferrer';el.className='policy-whatsapp-link';
+      }
+      if(node.getAttribute('dir')==='ltr'){el.dir='ltr';el.className='policy-phone';}
+      for(const child of node.childNodes)copySafe(child,el);
+      parent.append(el);
+    }
+    for(const child of parsed.body.childNodes)copySafe(child,content);
     modal.classList.add('open');
     modal.setAttribute('aria-hidden','false');
     document.body.classList.add('modal-open');
@@ -105,3 +122,5 @@ function closeInfoModal(){
     lastModalTrigger=null;
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeInfoModal();});
+
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-policy]').forEach(el=>el.addEventListener('click',()=>showPolicy(el.dataset.policy)));document.querySelectorAll('[data-action]').forEach(el=>el.addEventListener('click',()=>{switch(el.dataset.action){case 'whatsapp':openDirectWhatsApp();break;case 'faq':toggleFaq(el);break;case 'close-policy':closeInfoModal();break;}}));});

@@ -119,7 +119,7 @@
             </div>
 
             <!-- بنر التقسيط عبر تابي -->
-            <div class="installment-whatsapp-banner" onclick="openInstallmentWhatsApp()">
+            <div class="installment-whatsapp-banner" role="button" tabindex="0" aria-haspopup="dialog" id="tabby-preview-trigger">
                 <div class="inst-top-row">
                     <div class="inst-banner-left">
                         <span>متوفر بالتقسيط عبر</span>
@@ -363,9 +363,10 @@
 
     
 
+<dialog id="tabby-preview" aria-labelledby="tabby-preview-title"><button type="button" id="tabby-close" aria-label="إغلاق">×</button><h2 id="tabby-preview-title">خيارات التقسيط عبر تابي</h2><p>ادفع نصف المبلغ اليوم والباقي على دفعات شهرية.</p><div class="tabby-plan-options"><button type="button" data-months="2" aria-pressed="true">شهرين</button><button type="button" data-months="3" aria-pressed="false">3 أشهر</button></div><div id="tabby-schedule" aria-live="polite"></div><p class="tabby-disclaimer">حسبة توضيحية وليست عرضاً معتمداً من تابي. الدفعات الفعلية حسب الأهلية والشروط.</p><button type="button" id="tabby-continue">متابعة الطلب</button></dialog>
 <script src="store-config.js"></script>
 <script src="reviews.js"></script>
 <script src="script.js"></script>
-    <script src="checkout-redirect.js"></script>
+    <script src="checkout-redirect.js"></script><script src="tabby-preview.js"></script>
 </body>
 </html>

@@ -67,3 +67,6 @@
 
 /* Explicitly respect hidden on the existing-account form */
 .payment-details .existing-fields[hidden]{display:none!important}
+
+.checkout-shell [hidden]{display:none!important}
+#paid-contact{color:#00e096;font-size:.85rem}#payment-wait{font-size:.8rem;color:#aab9cc}

@@ -35,3 +35,6 @@ In GitHub repository Settings:
 - Protect `main`: require pull requests, block force pushes and deletions, and require status checks only after checks exist and are verified.
 
 These settings were not changed from this code-only session.
+
+## Dependency review
+Lucide is pinned to 0.456.0; runtime availability, icon compatibility and SRI hash remain to be verified before declaring dependency hardening complete. RMZ official embed is unchanged; do not pin or replace it without provider guidance. Google Fonts and Cloudinary remain external dependencies. Review CSP in report-only mode before enforcement.

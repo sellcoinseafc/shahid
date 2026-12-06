@@ -1,0 +1,3 @@
+// UI state only. A future documented RMZ adapter must supply verified results.
+// Never use this module as proof of payment or authorization to fulfill.
+(function(root){const transitions={idle:["pending"],pending:["success","failed","cancelled"],failed:["idle","pending"],cancelled:["idle","pending"],success:[]};root.NexoraPaymentState=Object.freeze({create(render){let state="idle";return Object.freeze({getState:()=>state,transition(next){if(!transitions[state].includes(next))return false;state=next;render(state);return true;}});}});})(window);
